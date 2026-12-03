@@ -16,5 +16,5 @@ Avant de commencer, assurez-vous d'avoir installé :
 Ouvrez un terminal (ou Git Bash / PowerShell) dans le dossier de votre choix et exécutez :
 
 ```bash
-git clone [https://github.com/RichelProgramming/DemarcheFacile.git](https://github.com/RichelProgramming/DemarcheFacile.git)
+git clone https://github.com/RichelProgramming/DemarcheFacile.git
 cd DemarcheFacile
