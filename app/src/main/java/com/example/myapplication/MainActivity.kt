@@ -50,6 +50,7 @@ class MainActivity : ComponentActivity() {
 
 
 }
+//page de vue
 @Composable
 fun BienVenue(){
 //ici on crée un column qui prendra nos éléments pour cette page.On pouvait plutôt tout mettre dans une boxepuis on suit par column
