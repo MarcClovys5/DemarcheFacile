@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "200307457589",
+    "project_id": "demarchefacile-9b1ca",
+    "storage_bucket": "demarchefacile-9b1ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:200307457589:android:4a3241c414dcbf78257b7c",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuEAA8oRP0fmhrWjdrTD9Xksvqo-wTzeA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:200307457589:android:1c674bf89f5940d2257b7c",
+        "android_client_info": {
+          "package_name": "com.exemple.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuEAA8oRP0fmhrWjdrTD9Xksvqo-wTzeA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
