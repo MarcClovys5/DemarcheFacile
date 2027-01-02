@@ -1,6 +1,7 @@
 package com.example.myapplication
 
 import android.util.Patterns
+import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -36,6 +37,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontWeight
@@ -212,6 +214,9 @@ fun InscripTion(onRetour:()-> Unit = {},
 
         Spacer(modifier = Modifier.height(30.dp))
 
+         val identification = remember { Identification() }
+         val context = LocalContext.current
+
         Button(onClick = {
             erreurNom = when{
                 nom.isBlank() -> "Entrez votre nom complet"
@@ -226,9 +231,16 @@ fun InscripTion(onRetour:()-> Unit = {},
                 if (mdp.length >= 8)"" else "8 caractères minimum"
 
             if(erreurNom == "" && erreurEmail == "" && erreurMdp == ""){
-                Utilisateur.nom = nom.trim()
-                Utilisateur.email = email.trim()
-                onInscrit()
+                identification.inscrire(email.trim(),mdp){succes,erreur->
+                    if (succes) {
+                        Utilisateur.nom = nom.trim()
+                        Utilisateur.email = email.trim()
+                        onInscrit()
+                    }else{
+                        Toast.makeText(context,erreur ?:"Echec", Toast.LENGTH_LONG).show()
+                    }
+                }
+
             }
 
         }
